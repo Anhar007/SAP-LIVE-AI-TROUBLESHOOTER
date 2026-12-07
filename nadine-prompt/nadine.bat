@@ -1,0 +1,1 @@
+C:\Users\user\.gemini\antigravity\scratch\nadine-prompt
